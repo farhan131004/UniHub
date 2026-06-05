@@ -9,9 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: "#0F172A",
+        navy: "#1C2B4A",
         royal: "#2563EB",
         gold: "#F59E0B",
+        parchment: "#F8F6F3",
+        linen: "#F3EFE9",
+        stone: "#D5D0C9",
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],

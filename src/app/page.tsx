@@ -4,9 +4,7 @@ import UniformCategories from "@/components/UniformCategories";
 import HowItWorks from "@/components/HowItWorks";
 import CustomizationOptions from "@/components/CustomizationOptions";
 import WhyChooseUs from "@/components/WhyChooseUs";
-import CatalogueShowcase from "@/components/CatalogueShowcase";
-import Testimonials from "@/components/Testimonials";
-import FAQ from "@/components/FAQ";
+import InstitutionsWeServe from "@/components/InstitutionsWeServe";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
 
@@ -20,9 +18,7 @@ export default function Home() {
         <HowItWorks />
         <CustomizationOptions />
         <WhyChooseUs />
-        <CatalogueShowcase />
-        <Testimonials />
-        <FAQ />
+        <InstitutionsWeServe />
         <FinalCTA />
       </main>
       <Footer />

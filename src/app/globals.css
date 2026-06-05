@@ -16,6 +16,8 @@ body {
   font-family: 'Inter', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, #F8F6F3 0%, #F1EEE8 100%);
+  background-attachment: fixed;
 }
 
 /* Custom scrollbar */

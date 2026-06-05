@@ -234,15 +234,9 @@ export default function CustomizationOptions() {
   return (
     <section
       id="customization"
-      className="py-24 bg-slate-950 relative overflow-hidden"
+      className="py-24 bg-[#ECE7E0] relative overflow-hidden"
       ref={ref}
     >
-      {/* Ambient blobs */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-0 left-1/4 w-[600px] h-[600px] rounded-full bg-blue-800/8 blur-[140px]" />
-        <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] rounded-full bg-blue-900/12 blur-[120px]" />
-      </div>
-
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section header */}
@@ -252,17 +246,17 @@ export default function CustomizationOptions() {
           transition={{ duration: 0.6 }}
           className="mb-12"
         >
-          <p className="text-blue-500 text-xs font-bold uppercase tracking-[0.2em] mb-3">
+          <p className="text-blue-600 text-xs font-bold uppercase tracking-[0.2em] mb-3">
             Tailored to You
           </p>
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white leading-tight">
+            <h2 className="text-4xl lg:text-5xl font-bold text-navy leading-tight">
               Every Detail,{" "}
-              <span className="bg-gradient-to-r from-blue-400 via-blue-300 to-blue-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent">
                 Customized
               </span>
             </h2>
-            <p className="text-slate-500 text-base max-w-sm leading-relaxed sm:text-right">
+            <p className="text-[#5C5650] text-base max-w-sm leading-relaxed sm:text-right">
               From fabric weight to embroidered crests — every element of your
               uniform is designed to your exact specification.
             </p>

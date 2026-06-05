@@ -172,7 +172,7 @@ export default function UniformCategories() {
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
   return (
-    <section id="categories" className="py-24 bg-slate-50" ref={ref}>
+    <section id="categories" className="py-24 bg-linen" ref={ref}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section header */}
@@ -192,13 +192,13 @@ export default function UniformCategories() {
                 Institution
               </span>
             </h2>
-            <p className="text-slate-500 text-base max-w-sm leading-relaxed sm:text-right">
+            <p className="text-[#5C5650] text-base max-w-sm leading-relaxed sm:text-right">
               From school corridors to operating theatres — we craft uniforms
               that carry your institution&apos;s identity.
             </p>
           </div>
           {/* Separator */}
-          <div className="mt-8 h-px bg-slate-200" />
+          <div className="mt-8 h-px bg-[#C8C3BB]" />
         </motion.div>
 
         {/* Full-width stacked cards */}

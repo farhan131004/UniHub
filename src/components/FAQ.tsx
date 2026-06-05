@@ -42,7 +42,7 @@ const faqs: FAQItem[] = [
   },
 ];
 
-function FAQItem({
+function FAQRow({
   item,
   index,
   inView,
@@ -55,13 +55,13 @@ function FAQItem({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 16 }}
+      initial={{ opacity: 0, y: 14 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ delay: index * 0.08, duration: 0.5 }}
-      className={`border rounded-2xl overflow-hidden transition-colors ${
+      transition={{ delay: index * 0.07, duration: 0.45, ease: "circOut" }}
+      className={`border rounded-xl overflow-hidden transition-all duration-200 ${
         isOpen
-          ? "border-blue-200 bg-blue-50/50"
-          : "border-slate-100 bg-white hover:border-slate-200"
+          ? "border-[#C8C3BB] bg-[#EDE9E3]"
+          : "border-[#D5D0C9] bg-parchment hover:border-[#C8C3BB]"
       }`}
     >
       <button
@@ -69,17 +69,21 @@ function FAQItem({
         className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
         aria-expanded={isOpen}
       >
-        <span className={`font-semibold text-sm sm:text-base ${isOpen ? "text-blue-700" : "text-slate-900"}`}>
+        <span
+          className={`font-semibold text-sm sm:text-[15px] transition-colors duration-150 ${
+            isOpen ? "text-blue-700" : "text-[#1C2B4A]"
+          }`}
+        >
           {item.question}
         </span>
         <span
-          className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center transition-colors ${
+          className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center transition-colors duration-150 ${
             isOpen
               ? "bg-blue-600 text-white"
-              : "bg-slate-100 text-slate-600"
+              : "bg-[#E5E0D8] text-[#5C5650]"
           }`}
         >
-          {isOpen ? <Minus size={14} /> : <Plus size={14} />}
+          {isOpen ? <Minus size={13} /> : <Plus size={13} />}
         </span>
       </button>
 
@@ -90,11 +94,11 @@ function FAQItem({
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: "circOut" }}
+            transition={{ duration: 0.28, ease: "circOut" }}
             className="overflow-hidden"
           >
-            <div className="px-6 pb-5">
-              <p className="text-slate-600 text-sm leading-7">{item.answer}</p>
+            <div className="px-6 pb-5 border-t border-[#D5D0C9]">
+              <p className="text-[#6B6460] text-sm leading-7 pt-4">{item.answer}</p>
             </div>
           </motion.div>
         )}
@@ -108,7 +112,7 @@ export default function FAQ() {
   const inView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="faq" className="py-24 bg-white" ref={ref}>
+    <section id="faq" className="py-24 bg-parchment" ref={ref}>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -117,24 +121,24 @@ export default function FAQ() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-50 border border-blue-100 rounded-full text-blue-600 text-xs font-semibold uppercase tracking-wider mb-4">
+          <p className="text-blue-600 text-[10px] font-bold uppercase tracking-[0.24em] mb-4">
             FAQ
-          </div>
+          </p>
           <h2 className="text-4xl lg:text-5xl font-bold text-navy mb-5">
             Frequently Asked{" "}
             <span className="bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent">
               Questions
             </span>
           </h2>
-          <p className="text-slate-500 text-lg">
+          <p className="text-[#5C5650] text-lg">
             Everything you need to know about working with UniHub.
           </p>
         </motion.div>
 
         {/* Accordion */}
-        <div className="space-y-3">
+        <div className="space-y-2.5">
           {faqs.map((faq, i) => (
-            <FAQItem key={i} item={faq} index={i} inView={inView} />
+            <FAQRow key={i} item={faq} index={i} inView={inView} />
           ))}
         </div>
 
@@ -142,8 +146,8 @@ export default function FAQ() {
         <motion.p
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}
-          transition={{ delay: 0.6, duration: 0.5 }}
-          className="text-center text-slate-500 text-sm mt-10"
+          transition={{ delay: 0.55, duration: 0.5 }}
+          className="text-center text-[#5C5650] text-sm mt-10"
         >
           Still have questions?{" "}
           <a

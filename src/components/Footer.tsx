@@ -26,10 +26,9 @@ const services = [
 const company = [
   { label: "About Us", href: "#" },
   { label: "How It Works", href: "#how-it-works" },
-  { label: "Catalogue", href: "#catalogue" },
-  { label: "Customization", href: "#" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "FAQ", href: "#faq" },
+  { label: "Institutions We Serve", href: "#institutions" },
+  { label: "Customization", href: "#customization" },
+  { label: "Why UniHub", href: "#why-us" },
 ];
 
 const social = [
